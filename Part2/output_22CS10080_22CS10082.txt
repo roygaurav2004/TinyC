@@ -1,0 +1,2074 @@
+Translation Unit
+  Translation Unit
+    Translation Unit
+      Translation Unit
+        Translation Unit
+          Translation Unit
+            Translation Unit
+              External Declaration
+                Declaration
+                  Declaration Specifiers
+                    Storage Class Specifier
+                      Extern : extern
+                    Declaration Specifiers
+                      Declaration Specifiers
+                        Type Specifier
+                          Float : float
+                        Declaration Specifiers : epsilon
+                  Init Declarator List
+                    Init Declarator List
+                      Init Declarator
+                        Declarator
+                          Pointer : epsilon
+                          Direct Declarator
+                            Identifier : globalVar
+                  Semicolon : ;
+            External Declaration
+              Declaration
+                Declaration Specifiers
+                  Storage Class Specifier
+                    Static : static
+                  Declaration Specifiers
+                    Declaration Specifiers
+                      Type Qualifier
+                        Const : const
+                      Declaration Specifiers
+                        Declaration Specifiers
+                          Type Specifier
+                            Int : int
+                          Declaration Specifiers : epsilon
+                Init Declarator List
+                  Init Declarator List
+                    Init Declarator
+                      Declarator
+                        Pointer : epsilon
+                        Direct Declarator
+                          Identifier : maxLimit
+                      Assign : =
+                      Initializer
+                        Assignment Expression
+                          Conditional Expression
+                            Logical OR Expression
+                              Logical AND Expression
+                                Inclusive OR Expression
+                                  Exclusive OR Expression
+                                    AND Expression
+                                      Equality Expression
+                                        Relational Expression
+                                          Shift Expression
+                                            Additive Expression
+                                              Multiplicative Expression
+                                                Cast Expression
+                                                  Unary Expression
+                                                    Postfix Expression
+                                                      Primary Expression
+                                                        INTEGER_CONST : 100
+                Semicolon : ;
+          External Declaration
+            Declaration
+              Declaration Specifiers
+                Storage Class Specifier
+                  Register : register
+                Declaration Specifiers
+                  Declaration Specifiers
+                    Type Specifier
+                      Int : int
+                    Declaration Specifiers : epsilon
+              Init Declarator List
+                Init Declarator List
+                  Init Declarator
+                    Declarator
+                      Pointer : epsilon
+                      Direct Declarator
+                        Identifier : regVar
+                    Assign : =
+                    Initializer
+                      Assignment Expression
+                        Conditional Expression
+                          Logical OR Expression
+                            Logical AND Expression
+                              Inclusive OR Expression
+                                Exclusive OR Expression
+                                  AND Expression
+                                    Equality Expression
+                                      Relational Expression
+                                        Shift Expression
+                                          Additive Expression
+                                            Multiplicative Expression
+                                              Cast Expression
+                                                Unary Expression
+                                                  Postfix Expression
+                                                    Primary Expression
+                                                      INTEGER_CONST : 15
+              Semicolon : ;
+        External Declaration
+          Declaration
+            Declaration Specifiers
+              Type Specifier
+                Bool : _Bool
+              Declaration Specifiers : epsilon
+            Init Declarator List
+              Init Declarator List
+                Init Declarator
+                  Declarator
+                    Pointer : epsilon
+                    Direct Declarator
+                      Identifier : flag
+                  Assign : =
+                  Initializer
+                    Assignment Expression
+                      Conditional Expression
+                        Logical OR Expression
+                          Logical AND Expression
+                            Inclusive OR Expression
+                              Exclusive OR Expression
+                                AND Expression
+                                  Equality Expression
+                                    Relational Expression
+                                      Shift Expression
+                                        Additive Expression
+                                          Multiplicative Expression
+                                            Cast Expression
+                                              Unary Expression
+                                                Postfix Expression
+                                                  Primary Expression
+                                                    INTEGER_CONST : 0
+            Semicolon : ;
+      External Declaration
+        Declaration
+          Declaration Specifiers
+            Type Specifier
+              Enum Specifier
+                Enum : enum
+                Identifier : colors
+                Curly Brace Open : {
+                Enumerator List
+                  Enumerator List
+                    Enumerator List
+                      Enumerator List
+                        Enumerator List
+                          Enumerator
+                            Identifier : Red
+                            Assign : =
+                            Constant Expression
+                              Conditional Expression
+                                Logical OR Expression
+                                  Logical AND Expression
+                                    Inclusive OR Expression
+                                      Exclusive OR Expression
+                                        AND Expression
+                                          Equality Expression
+                                            Relational Expression
+                                              Shift Expression
+                                                Additive Expression
+                                                  Multiplicative Expression
+                                                    Cast Expression
+                                                      Unary Expression
+                                                        Postfix Expression
+                                                          Primary Expression
+                                                            INTEGER_CONST : 0
+                        Comma : ,
+                        Enumerator
+                          Identifier : Green
+                      Comma : ,
+                      Enumerator
+                        Identifier : Blue
+                    Comma : ,
+                    Enumerator
+                      Identifier : Yellow
+                  Comma : ,
+                  Enumerator
+                    Identifier : Purple
+                Curly Brace Close : }
+            Declaration Specifiers : epsilon
+          Init Declarator List : epsilon
+          Semicolon : ;
+    External Declaration
+      Function Definition
+        Declaration Specifiers
+          Function Specifier
+            Inline : inline
+          Declaration Specifiers
+            Declaration Specifiers
+              Type Specifier
+                Int : int
+              Declaration Specifiers : epsilon
+        Declarator
+          Pointer : epsilon
+          Direct Declarator
+            Direct Declarator
+              Identifier : square
+            Parenthesis Open : (
+            Parameter Type List
+              Parameter List
+                Parameter Declaration
+                  Declaration Specifiers
+                    Type Specifier
+                      Int : int
+                    Declaration Specifiers : epsilon
+                  Declarator
+                    Pointer : epsilon
+                    Direct Declarator
+                      Identifier : num
+            Parenthesis Close : )
+        Declaration List : epsilon
+        Compound Statement
+          Curly Brace Open : {
+          Block Item List
+            Block Item List
+              Block Item
+                Statement
+                  Jump Statement
+                    Return : return
+                    Expression
+                      Expression
+                        Assignment Expression
+                          Conditional Expression
+                            Logical OR Expression
+                              Logical AND Expression
+                                Inclusive OR Expression
+                                  Exclusive OR Expression
+                                    AND Expression
+                                      Equality Expression
+                                        Relational Expression
+                                          Shift Expression
+                                            Additive Expression
+                                              Multiplicative Expression
+                                                Multiplicative Expression
+                                                  Cast Expression
+                                                    Unary Expression
+                                                      Postfix Expression
+                                                        Primary Expression
+                                                          Identifier : num
+                                                Multiply : *
+                                                Cast Expression
+                                                  Unary Expression
+                                                    Postfix Expression
+                                                      Primary Expression
+                                                        Identifier : num
+                    Semicolon : ;
+          Curly Brace Close : }
+  External Declaration
+    Function Definition
+      Declaration Specifiers
+        Type Specifier
+          Int : int
+        Declaration Specifiers : epsilon
+      Declarator
+        Pointer : epsilon
+        Direct Declarator
+          Direct Declarator
+            Identifier : main
+          Parenthesis Open : (
+          Identifier List : epsilon
+          Parenthesis Close : )
+      Declaration List : epsilon
+      Compound Statement
+        Curly Brace Open : {
+        Block Item List
+          Block Item List
+            Block Item List
+              Block Item List
+                Block Item List
+                  Block Item List
+                    Block Item List
+                      Block Item List
+                        Block Item List
+                          Block Item List
+                            Block Item List
+                              Block Item List
+                                Block Item List
+                                  Block Item List
+                                    Block Item List
+                                      Block Item List
+                                        Block Item List
+                                          Block Item List
+                                            Block Item List
+                                              Block Item List
+                                                Block Item List
+                                                  Block Item List
+                                                    Block Item List
+                                                      Block Item List
+                                                        Block Item List
+                                                          Block Item List
+                                                            Block Item List
+                                                              Block Item List
+                                                                Block Item List
+                                                                  Block Item List
+                                                                    Block Item List
+                                                                      Block Item List
+                                                                        Block Item List
+                                                                          Block Item List
+                                                                            Block Item List
+                                                                              Block Item List
+                                                                                Block Item List
+                                                                                  Block Item List
+                                                                                    Block Item List
+                                                                                      Block Item List
+                                                                                        Block Item List
+                                                                                          Block Item List
+                                                                                            Block Item
+                                                                                              Declaration
+                                                                                                Declaration Specifiers
+                                                                                                  Type Specifier
+                                                                                                    Unsigned : unsigned
+                                                                                                  Declaration Specifiers
+                                                                                                    Declaration Specifiers
+                                                                                                      Type Specifier
+                                                                                                        Long : long
+                                                                                                      Declaration Specifiers : epsilon
+                                                                                                Init Declarator List
+                                                                                                  Init Declarator List
+                                                                                                    Init Declarator
+                                                                                                      Declarator
+                                                                                                        Pointer : epsilon
+                                                                                                        Direct Declarator
+                                                                                                          Identifier : bigNumber
+                                                                                                      Assign : =
+                                                                                                      Initializer
+                                                                                                        Assignment Expression
+                                                                                                          Conditional Expression
+                                                                                                            Logical OR Expression
+                                                                                                              Logical AND Expression
+                                                                                                                Inclusive OR Expression
+                                                                                                                  Exclusive OR Expression
+                                                                                                                    AND Expression
+                                                                                                                      Equality Expression
+                                                                                                                        Relational Expression
+                                                                                                                          Shift Expression
+                                                                                                                            Additive Expression
+                                                                                                                              Multiplicative Expression
+                                                                                                                                Cast Expression
+                                                                                                                                  Unary Expression
+                                                                                                                                    Postfix Expression
+                                                                                                                                      Primary Expression
+                                                                                                                                        INTEGER_CONST : 1410065407
+                                                                                                Semicolon : ;
+                                                                                          Block Item
+                                                                                            Declaration
+                                                                                              Declaration Specifiers
+                                                                                                Type Specifier
+                                                                                                  Enum Specifier
+                                                                                                    Enum : enum
+                                                                                                    Identifier : colors
+                                                                                                Declaration Specifiers : epsilon
+                                                                                              Init Declarator List
+                                                                                                Init Declarator List
+                                                                                                  Init Declarator
+                                                                                                    Declarator
+                                                                                                      Pointer : epsilon
+                                                                                                      Direct Declarator
+                                                                                                        Identifier : favoriteColor
+                                                                                                    Assign : =
+                                                                                                    Initializer
+                                                                                                      Assignment Expression
+                                                                                                        Conditional Expression
+                                                                                                          Logical OR Expression
+                                                                                                            Logical AND Expression
+                                                                                                              Inclusive OR Expression
+                                                                                                                Exclusive OR Expression
+                                                                                                                  AND Expression
+                                                                                                                    Equality Expression
+                                                                                                                      Relational Expression
+                                                                                                                        Shift Expression
+                                                                                                                          Additive Expression
+                                                                                                                            Multiplicative Expression
+                                                                                                                              Cast Expression
+                                                                                                                                Unary Expression
+                                                                                                                                  Postfix Expression
+                                                                                                                                    Primary Expression
+                                                                                                                                      Identifier : Blue
+                                                                                              Semicolon : ;
+                                                                                        Block Item
+                                                                                          Declaration
+                                                                                            Declaration Specifiers
+                                                                                              Type Specifier
+                                                                                                Double : double
+                                                                                              Declaration Specifiers : epsilon
+                                                                                            Init Declarator List
+                                                                                              Init Declarator List
+                                                                                                Init Declarator
+                                                                                                  Declarator
+                                                                                                    Pointer : epsilon
+                                                                                                    Direct Declarator
+                                                                                                      Identifier : pi_value
+                                                                                                  Assign : =
+                                                                                                  Initializer
+                                                                                                    Assignment Expression
+                                                                                                      Conditional Expression
+                                                                                                        Logical OR Expression
+                                                                                                          Logical AND Expression
+                                                                                                            Inclusive OR Expression
+                                                                                                              Exclusive OR Expression
+                                                                                                                AND Expression
+                                                                                                                  Equality Expression
+                                                                                                                    Relational Expression
+                                                                                                                      Shift Expression
+                                                                                                                        Additive Expression
+                                                                                                                          Multiplicative Expression
+                                                                                                                            Cast Expression
+                                                                                                                              Unary Expression
+                                                                                                                                Postfix Expression
+                                                                                                                                  Primary Expression
+                                                                                                                                    FLOATING_CONST : 0.000000
+                                                                                            Semicolon : ;
+                                                                                      Block Item
+                                                                                        Declaration
+                                                                                          Declaration Specifiers
+                                                                                            Type Specifier
+                                                                                              Double : double
+                                                                                            Declaration Specifiers : epsilon
+                                                                                          Init Declarator List
+                                                                                            Init Declarator List
+                                                                                              Init Declarator
+                                                                                                Declarator
+                                                                                                  Pointer : epsilon
+                                                                                                  Direct Declarator
+                                                                                                    Identifier : sci_val1
+                                                                                                Assign : =
+                                                                                                Initializer
+                                                                                                  Assignment Expression
+                                                                                                    Conditional Expression
+                                                                                                      Logical OR Expression
+                                                                                                        Logical AND Expression
+                                                                                                          Inclusive OR Expression
+                                                                                                            Exclusive OR Expression
+                                                                                                              AND Expression
+                                                                                                                Equality Expression
+                                                                                                                  Relational Expression
+                                                                                                                    Shift Expression
+                                                                                                                      Additive Expression
+                                                                                                                        Multiplicative Expression
+                                                                                                                          Cast Expression
+                                                                                                                            Unary Expression
+                                                                                                                              Postfix Expression
+                                                                                                                                Primary Expression
+                                                                                                                                  FLOATING_CONST : -0.000000
+                                                                                          Semicolon : ;
+                                                                                    Block Item
+                                                                                      Declaration
+                                                                                        Declaration Specifiers
+                                                                                          Type Specifier
+                                                                                            Double : double
+                                                                                          Declaration Specifiers : epsilon
+                                                                                        Init Declarator List
+                                                                                          Init Declarator List
+                                                                                            Init Declarator
+                                                                                              Declarator
+                                                                                                Pointer : epsilon
+                                                                                                Direct Declarator
+                                                                                                  Identifier : sci_val2
+                                                                                              Assign : =
+                                                                                              Initializer
+                                                                                                Assignment Expression
+                                                                                                  Conditional Expression
+                                                                                                    Logical OR Expression
+                                                                                                      Logical AND Expression
+                                                                                                        Inclusive OR Expression
+                                                                                                          Exclusive OR Expression
+                                                                                                            AND Expression
+                                                                                                              Equality Expression
+                                                                                                                Relational Expression
+                                                                                                                  Shift Expression
+                                                                                                                    Additive Expression
+                                                                                                                      Multiplicative Expression
+                                                                                                                        Cast Expression
+                                                                                                                          Unary Expression
+                                                                                                                            Postfix Expression
+                                                                                                                              Primary Expression
+                                                                                                                                FLOATING_CONST : 0.000000
+                                                                                        Semicolon : ;
+                                                                                  Block Item
+                                                                                    Declaration
+                                                                                      Declaration Specifiers
+                                                                                        Type Specifier
+                                                                                          Double : double
+                                                                                        Declaration Specifiers : epsilon
+                                                                                      Init Declarator List
+                                                                                        Init Declarator List
+                                                                                          Init Declarator
+                                                                                            Declarator
+                                                                                              Pointer : epsilon
+                                                                                              Direct Declarator
+                                                                                                Identifier : sci_val3
+                                                                                            Assign : =
+                                                                                            Initializer
+                                                                                              Assignment Expression
+                                                                                                Conditional Expression
+                                                                                                  Logical OR Expression
+                                                                                                    Logical AND Expression
+                                                                                                      Inclusive OR Expression
+                                                                                                        Exclusive OR Expression
+                                                                                                          AND Expression
+                                                                                                            Equality Expression
+                                                                                                              Relational Expression
+                                                                                                                Shift Expression
+                                                                                                                  Additive Expression
+                                                                                                                    Multiplicative Expression
+                                                                                                                      Cast Expression
+                                                                                                                        Unary Expression
+                                                                                                                          Postfix Expression
+                                                                                                                            Primary Expression
+                                                                                                                              FLOATING_CONST : 0.000000
+                                                                                      Semicolon : ;
+                                                                                Block Item
+                                                                                  Declaration
+                                                                                    Declaration Specifiers
+                                                                                      Type Specifier
+                                                                                        Char : char
+                                                                                      Declaration Specifiers : epsilon
+                                                                                    Init Declarator List
+                                                                                      Init Declarator List
+                                                                                        Init Declarator
+                                                                                          Declarator
+                                                                                            Pointer : epsilon
+                                                                                            Direct Declarator
+                                                                                              Identifier : grade
+                                                                                          Assign : =
+                                                                                          Initializer
+                                                                                            Assignment Expression
+                                                                                              Conditional Expression
+                                                                                                Logical OR Expression
+                                                                                                  Logical AND Expression
+                                                                                                    Inclusive OR Expression
+                                                                                                      Exclusive OR Expression
+                                                                                                        AND Expression
+                                                                                                          Equality Expression
+                                                                                                            Relational Expression
+                                                                                                              Shift Expression
+                                                                                                                Additive Expression
+                                                                                                                  Multiplicative Expression
+                                                                                                                    Cast Expression
+                                                                                                                      Unary Expression
+                                                                                                                        Postfix Expression
+                                                                                                                          Primary Expression
+                                                                                                                            CHAR_CONST : 39
+                                                                                    Semicolon : ;
+                                                                              Block Item
+                                                                                Declaration
+                                                                                  Declaration Specifiers
+                                                                                    Type Specifier
+                                                                                      Char : char
+                                                                                    Declaration Specifiers : epsilon
+                                                                                  Init Declarator List
+                                                                                    Init Declarator List
+                                                                                      Init Declarator
+                                                                                        Declarator
+                                                                                          Pointer : epsilon
+                                                                                          Direct Declarator
+                                                                                            Identifier : newline
+                                                                                        Assign : =
+                                                                                        Initializer
+                                                                                          Assignment Expression
+                                                                                            Conditional Expression
+                                                                                              Logical OR Expression
+                                                                                                Logical AND Expression
+                                                                                                  Inclusive OR Expression
+                                                                                                    Exclusive OR Expression
+                                                                                                      AND Expression
+                                                                                                        Equality Expression
+                                                                                                          Relational Expression
+                                                                                                            Shift Expression
+                                                                                                              Additive Expression
+                                                                                                                Multiplicative Expression
+                                                                                                                  Cast Expression
+                                                                                                                    Unary Expression
+                                                                                                                      Postfix Expression
+                                                                                                                        Primary Expression
+                                                                                                                          CHAR_CONST : 39
+                                                                                  Semicolon : ;
+                                                                            Block Item
+                                                                              Declaration
+                                                                                Declaration Specifiers
+                                                                                  Type Specifier
+                                                                                    Char : char
+                                                                                  Declaration Specifiers : epsilon
+                                                                                Init Declarator List
+                                                                                  Init Declarator List
+                                                                                    Init Declarator
+                                                                                      Declarator
+                                                                                        Pointer : epsilon
+                                                                                        Direct Declarator
+                                                                                          Direct Declarator
+                                                                                            Identifier : empty
+                                                                                          Square Brace Open : [
+                                                                                          Type Qualifier List : epsilon
+                                                                                          Assignment Expression : epsilon
+                                                                                          Square Brace Close : ]
+                                                                                      Assign : =
+                                                                                      Initializer
+                                                                                        Assignment Expression
+                                                                                          Conditional Expression
+                                                                                            Logical OR Expression
+                                                                                              Logical AND Expression
+                                                                                                Inclusive OR Expression
+                                                                                                  Exclusive OR Expression
+                                                                                                    AND Expression
+                                                                                                      Equality Expression
+                                                                                                        Relational Expression
+                                                                                                          Shift Expression
+                                                                                                            Additive Expression
+                                                                                                              Multiplicative Expression
+                                                                                                                Cast Expression
+                                                                                                                  Unary Expression
+                                                                                                                    Postfix Expression
+                                                                                                                      Primary Expression
+                                                                                                                        String Literal : " "
+                                                                                Semicolon : ;
+                                                                          Block Item
+                                                                            Declaration
+                                                                              Declaration Specifiers
+                                                                                Type Specifier
+                                                                                  Char : char
+                                                                                Declaration Specifiers : epsilon
+                                                                              Init Declarator List
+                                                                                Init Declarator List
+                                                                                  Init Declarator
+                                                                                    Declarator
+                                                                                      Pointer : epsilon
+                                                                                      Direct Declarator
+                                                                                        Direct Declarator
+                                                                                          Identifier : sentence
+                                                                                        Square Brace Open : [
+                                                                                        Type Qualifier List : epsilon
+                                                                                        Assignment Expression : epsilon
+                                                                                        Square Brace Close : ]
+                                                                                    Assign : =
+                                                                                    Initializer
+                                                                                      Assignment Expression
+                                                                                        Conditional Expression
+                                                                                          Logical OR Expression
+                                                                                            Logical AND Expression
+                                                                                              Inclusive OR Expression
+                                                                                                Exclusive OR Expression
+                                                                                                  AND Expression
+                                                                                                    Equality Expression
+                                                                                                      Relational Expression
+                                                                                                        Shift Expression
+                                                                                                          Additive Expression
+                                                                                                            Multiplicative Expression
+                                                                                                              Cast Expression
+                                                                                                                Unary Expression
+                                                                                                                  Postfix Expression
+                                                                                                                    Primary Expression
+                                                                                                                      String Literal : "C programming is fun!\nLet's code."
+                                                                              Semicolon : ;
+                                                                        Block Item
+                                                                          Declaration
+                                                                            Declaration Specifiers
+                                                                              Type Specifier
+                                                                                Int : int
+                                                                              Declaration Specifiers : epsilon
+                                                                            Init Declarator List
+                                                                              Init Declarator List
+                                                                                Init Declarator List
+                                                                                  Init Declarator
+                                                                                    Declarator
+                                                                                      Pointer : epsilon
+                                                                                      Direct Declarator
+                                                                                        Identifier : x
+                                                                                    Assign : =
+                                                                                    Initializer
+                                                                                      Assignment Expression
+                                                                                        Conditional Expression
+                                                                                          Logical OR Expression
+                                                                                            Logical AND Expression
+                                                                                              Inclusive OR Expression
+                                                                                                Exclusive OR Expression
+                                                                                                  AND Expression
+                                                                                                    Equality Expression
+                                                                                                      Relational Expression
+                                                                                                        Shift Expression
+                                                                                                          Additive Expression
+                                                                                                            Multiplicative Expression
+                                                                                                              Cast Expression
+                                                                                                                Unary Expression
+                                                                                                                  Postfix Expression
+                                                                                                                    Primary Expression
+                                                                                                                      INTEGER_CONST : 5
+                                                                                Comma : ,
+                                                                                Init Declarator
+                                                                                  Declarator
+                                                                                    Pointer : epsilon
+                                                                                    Direct Declarator
+                                                                                      Identifier : y
+                                                                                  Assign : =
+                                                                                  Initializer
+                                                                                    Assignment Expression
+                                                                                      Conditional Expression
+                                                                                        Logical OR Expression
+                                                                                          Logical AND Expression
+                                                                                            Inclusive OR Expression
+                                                                                              Exclusive OR Expression
+                                                                                                AND Expression
+                                                                                                  Equality Expression
+                                                                                                    Relational Expression
+                                                                                                      Shift Expression
+                                                                                                        Additive Expression
+                                                                                                          Multiplicative Expression
+                                                                                                            Cast Expression
+                                                                                                              Unary Expression
+                                                                                                                Postfix Expression
+                                                                                                                  Primary Expression
+                                                                                                                    INTEGER_CONST : 10
+                                                                            Semicolon : ;
+                                                                      Block Item
+                                                                        Statement
+                                                                          Expression Statement
+                                                                            Expression
+                                                                              Expression
+                                                                                Assignment Expression
+                                                                                  Conditional Expression
+                                                                                    Logical OR Expression
+                                                                                      Logical AND Expression
+                                                                                        Inclusive OR Expression
+                                                                                          Exclusive OR Expression
+                                                                                            AND Expression
+                                                                                              Equality Expression
+                                                                                                Relational Expression
+                                                                                                  Shift Expression
+                                                                                                    Additive Expression
+                                                                                                      Multiplicative Expression
+                                                                                                        Cast Expression
+                                                                                                          Unary Expression
+                                                                                                            Postfix Expression
+                                                                                                              Postfix Expression
+                                                                                                                Primary Expression
+                                                                                                                  Identifier : x
+                                                                                                              Increment : ++
+                                                                            Semicolon : ;
+                                                                    Block Item
+                                                                      Statement
+                                                                        Expression Statement
+                                                                          Expression
+                                                                            Expression
+                                                                              Assignment Expression
+                                                                                Conditional Expression
+                                                                                  Logical OR Expression
+                                                                                    Logical AND Expression
+                                                                                      Inclusive OR Expression
+                                                                                        Exclusive OR Expression
+                                                                                          AND Expression
+                                                                                            Equality Expression
+                                                                                              Relational Expression
+                                                                                                Shift Expression
+                                                                                                  Additive Expression
+                                                                                                    Multiplicative Expression
+                                                                                                      Cast Expression
+                                                                                                        Unary Expression
+                                                                                                          Postfix Expression
+                                                                                                            Postfix Expression
+                                                                                                              Primary Expression
+                                                                                                                Identifier : x
+                                                                                                            Decrement : --
+                                                                          Semicolon : ;
+                                                                  Block Item
+                                                                    Statement
+                                                                      Expression Statement
+                                                                        Expression
+                                                                          Expression
+                                                                            Assignment Expression
+                                                                              Unary Expression
+                                                                                Postfix Expression
+                                                                                  Primary Expression
+                                                                                    Identifier : x
+                                                                              Assignment Operator
+                                                                                Assign : =
+                                                                              Assignment Expression
+                                                                                Conditional Expression
+                                                                                  Logical OR Expression
+                                                                                    Logical AND Expression
+                                                                                      Inclusive OR Expression
+                                                                                        Exclusive OR Expression
+                                                                                          AND Expression
+                                                                                            Equality Expression
+                                                                                              Relational Expression
+                                                                                                Shift Expression
+                                                                                                  Additive Expression
+                                                                                                    Multiplicative Expression
+                                                                                                      Multiplicative Expression
+                                                                                                        Cast Expression
+                                                                                                          Unary Expression
+                                                                                                            Postfix Expression
+                                                                                                              Primary Expression
+                                                                                                                Identifier : x
+                                                                                                      Multiply : *
+                                                                                                      Cast Expression
+                                                                                                        Unary Expression
+                                                                                                          Postfix Expression
+                                                                                                            Primary Expression
+                                                                                                              Identifier : y
+                                                                        Semicolon : ;
+                                                                Block Item
+                                                                  Statement
+                                                                    Expression Statement
+                                                                      Expression
+                                                                        Expression
+                                                                          Assignment Expression
+                                                                            Unary Expression
+                                                                              Postfix Expression
+                                                                                Primary Expression
+                                                                                  Identifier : x
+                                                                            Assignment Operator
+                                                                              Assign : =
+                                                                            Assignment Expression
+                                                                              Conditional Expression
+                                                                                Logical OR Expression
+                                                                                  Logical AND Expression
+                                                                                    Inclusive OR Expression
+                                                                                      Exclusive OR Expression
+                                                                                        AND Expression
+                                                                                          Equality Expression
+                                                                                            Relational Expression
+                                                                                              Shift Expression
+                                                                                                Additive Expression
+                                                                                                  Multiplicative Expression
+                                                                                                    Multiplicative Expression
+                                                                                                      Cast Expression
+                                                                                                        Unary Expression
+                                                                                                          Postfix Expression
+                                                                                                            Primary Expression
+                                                                                                              Identifier : x
+                                                                                                    Divide : /
+                                                                                                    Cast Expression
+                                                                                                      Unary Expression
+                                                                                                        Postfix Expression
+                                                                                                          Primary Expression
+                                                                                                            Identifier : y
+                                                                      Semicolon : ;
+                                                              Block Item
+                                                                Statement
+                                                                  Expression Statement
+                                                                    Expression
+                                                                      Expression
+                                                                        Assignment Expression
+                                                                          Unary Expression
+                                                                            Postfix Expression
+                                                                              Primary Expression
+                                                                                Identifier : x
+                                                                          Assignment Operator
+                                                                            Assign : =
+                                                                          Assignment Expression
+                                                                            Conditional Expression
+                                                                              Logical OR Expression
+                                                                                Logical AND Expression
+                                                                                  Inclusive OR Expression
+                                                                                    Exclusive OR Expression
+                                                                                      AND Expression
+                                                                                        Equality Expression
+                                                                                          Relational Expression
+                                                                                            Shift Expression
+                                                                                              Additive Expression
+                                                                                                Multiplicative Expression
+                                                                                                  Multiplicative Expression
+                                                                                                    Cast Expression
+                                                                                                      Unary Expression
+                                                                                                        Postfix Expression
+                                                                                                          Primary Expression
+                                                                                                            Identifier : x
+                                                                                                  Modulo : %
+                                                                                                  Cast Expression
+                                                                                                    Unary Expression
+                                                                                                      Postfix Expression
+                                                                                                        Primary Expression
+                                                                                                          Identifier : y
+                                                                    Semicolon : ;
+                                                            Block Item
+                                                              Statement
+                                                                Expression Statement
+                                                                  Expression
+                                                                    Expression
+                                                                      Assignment Expression
+                                                                        Unary Expression
+                                                                          Postfix Expression
+                                                                            Primary Expression
+                                                                              Identifier : x
+                                                                        Assignment Operator
+                                                                          Assign : =
+                                                                        Assignment Expression
+                                                                          Conditional Expression
+                                                                            Logical OR Expression
+                                                                              Logical AND Expression
+                                                                                Inclusive OR Expression
+                                                                                  Exclusive OR Expression
+                                                                                    AND Expression
+                                                                                      Equality Expression
+                                                                                        Relational Expression
+                                                                                          Shift Expression
+                                                                                            Additive Expression
+                                                                                              Additive Expression
+                                                                                                Multiplicative Expression
+                                                                                                  Cast Expression
+                                                                                                    Unary Expression
+                                                                                                      Postfix Expression
+                                                                                                        Primary Expression
+                                                                                                          Identifier : x
+                                                                                              Add : +
+                                                                                              Multiplicative Expression
+                                                                                                Cast Expression
+                                                                                                  Unary Expression
+                                                                                                    Postfix Expression
+                                                                                                      Primary Expression
+                                                                                                        Identifier : y
+                                                                  Semicolon : ;
+                                                          Block Item
+                                                            Statement
+                                                              Expression Statement
+                                                                Expression
+                                                                  Expression
+                                                                    Assignment Expression
+                                                                      Unary Expression
+                                                                        Postfix Expression
+                                                                          Primary Expression
+                                                                            Identifier : x
+                                                                      Assignment Operator
+                                                                        Assign : =
+                                                                      Assignment Expression
+                                                                        Conditional Expression
+                                                                          Logical OR Expression
+                                                                            Logical AND Expression
+                                                                              Inclusive OR Expression
+                                                                                Exclusive OR Expression
+                                                                                  AND Expression
+                                                                                    Equality Expression
+                                                                                      Relational Expression
+                                                                                        Shift Expression
+                                                                                          Additive Expression
+                                                                                            Additive Expression
+                                                                                              Multiplicative Expression
+                                                                                                Cast Expression
+                                                                                                  Unary Expression
+                                                                                                    Postfix Expression
+                                                                                                      Primary Expression
+                                                                                                        Identifier : x
+                                                                                            Subtract : -
+                                                                                            Multiplicative Expression
+                                                                                              Cast Expression
+                                                                                                Unary Expression
+                                                                                                  Postfix Expression
+                                                                                                    Primary Expression
+                                                                                                      Identifier : y
+                                                                Semicolon : ;
+                                                        Block Item
+                                                          Statement
+                                                            Expression Statement
+                                                              Expression
+                                                                Expression
+                                                                  Assignment Expression
+                                                                    Unary Expression
+                                                                      Postfix Expression
+                                                                        Primary Expression
+                                                                          Identifier : x
+                                                                    Assignment Operator
+                                                                      Assign : =
+                                                                    Assignment Expression
+                                                                      Conditional Expression
+                                                                        Logical OR Expression
+                                                                          Logical AND Expression
+                                                                            Inclusive OR Expression
+                                                                              Exclusive OR Expression
+                                                                                AND Expression
+                                                                                  AND Expression
+                                                                                    Equality Expression
+                                                                                      Relational Expression
+                                                                                        Shift Expression
+                                                                                          Additive Expression
+                                                                                            Multiplicative Expression
+                                                                                              Cast Expression
+                                                                                                Unary Expression
+                                                                                                  Postfix Expression
+                                                                                                    Primary Expression
+                                                                                                      Identifier : x
+                                                                                  Bitwise AND : &
+                                                                                  Equality Expression
+                                                                                    Relational Expression
+                                                                                      Shift Expression
+                                                                                        Additive Expression
+                                                                                          Multiplicative Expression
+                                                                                            Cast Expression
+                                                                                              Unary Expression
+                                                                                                Postfix Expression
+                                                                                                  Primary Expression
+                                                                                                    Identifier : y
+                                                              Semicolon : ;
+                                                      Block Item
+                                                        Statement
+                                                          Expression Statement
+                                                            Expression
+                                                              Expression
+                                                                Assignment Expression
+                                                                  Unary Expression
+                                                                    Postfix Expression
+                                                                      Primary Expression
+                                                                        Identifier : x
+                                                                  Assignment Operator
+                                                                    Assign : =
+                                                                  Assignment Expression
+                                                                    Conditional Expression
+                                                                      Logical OR Expression
+                                                                        Logical AND Expression
+                                                                          Inclusive OR Expression
+                                                                            Inclusive OR Expression
+                                                                              Exclusive OR Expression
+                                                                                AND Expression
+                                                                                  Equality Expression
+                                                                                    Relational Expression
+                                                                                      Shift Expression
+                                                                                        Additive Expression
+                                                                                          Multiplicative Expression
+                                                                                            Cast Expression
+                                                                                              Unary Expression
+                                                                                                Postfix Expression
+                                                                                                  Primary Expression
+                                                                                                    Identifier : x
+                                                                            Bitwise OR : |
+                                                                            Exclusive OR Expression
+                                                                              AND Expression
+                                                                                Equality Expression
+                                                                                  Relational Expression
+                                                                                    Shift Expression
+                                                                                      Additive Expression
+                                                                                        Multiplicative Expression
+                                                                                          Cast Expression
+                                                                                            Unary Expression
+                                                                                              Postfix Expression
+                                                                                                Primary Expression
+                                                                                                  Identifier : y
+                                                            Semicolon : ;
+                                                    Block Item
+                                                      Statement
+                                                        Expression Statement
+                                                          Expression
+                                                            Expression
+                                                              Assignment Expression
+                                                                Unary Expression
+                                                                  Postfix Expression
+                                                                    Primary Expression
+                                                                      Identifier : x
+                                                                Assignment Operator
+                                                                  Assign : =
+                                                                Assignment Expression
+                                                                  Conditional Expression
+                                                                    Logical OR Expression
+                                                                      Logical AND Expression
+                                                                        Inclusive OR Expression
+                                                                          Exclusive OR Expression
+                                                                            Exclusive OR Expression
+                                                                              AND Expression
+                                                                                Equality Expression
+                                                                                  Relational Expression
+                                                                                    Shift Expression
+                                                                                      Additive Expression
+                                                                                        Multiplicative Expression
+                                                                                          Cast Expression
+                                                                                            Unary Expression
+                                                                                              Postfix Expression
+                                                                                                Primary Expression
+                                                                                                  Identifier : x
+                                                                            Bitwise XOR : ^
+                                                                            AND Expression
+                                                                              Equality Expression
+                                                                                Relational Expression
+                                                                                  Shift Expression
+                                                                                    Additive Expression
+                                                                                      Multiplicative Expression
+                                                                                        Cast Expression
+                                                                                          Unary Expression
+                                                                                            Postfix Expression
+                                                                                              Primary Expression
+                                                                                                Identifier : y
+                                                          Semicolon : ;
+                                                  Block Item
+                                                    Statement
+                                                      Expression Statement
+                                                        Expression
+                                                          Expression
+                                                            Assignment Expression
+                                                              Unary Expression
+                                                                Postfix Expression
+                                                                  Primary Expression
+                                                                    Identifier : x
+                                                              Assignment Operator
+                                                                Assign : =
+                                                              Assignment Expression
+                                                                Conditional Expression
+                                                                  Logical OR Expression
+                                                                    Logical AND Expression
+                                                                      Inclusive OR Expression
+                                                                        Exclusive OR Expression
+                                                                          AND Expression
+                                                                            Equality Expression
+                                                                              Relational Expression
+                                                                                Shift Expression
+                                                                                  Additive Expression
+                                                                                    Multiplicative Expression
+                                                                                      Cast Expression
+                                                                                        Unary Expression
+                                                                                          Unary Operator
+                                                                                            Bitwise Nor : ~
+                                                                                          Cast Expression
+                                                                                            Unary Expression
+                                                                                              Postfix Expression
+                                                                                                Primary Expression
+                                                                                                  Identifier : y
+                                                        Semicolon : ;
+                                                Block Item
+                                                  Statement
+                                                    Expression Statement
+                                                      Expression
+                                                        Expression
+                                                          Assignment Expression
+                                                            Unary Expression
+                                                              Postfix Expression
+                                                                Primary Expression
+                                                                  Identifier : x
+                                                            Assignment Operator
+                                                              Assign : =
+                                                            Assignment Expression
+                                                              Conditional Expression
+                                                                Logical OR Expression
+                                                                  Logical AND Expression
+                                                                    Inclusive OR Expression
+                                                                      Exclusive OR Expression
+                                                                        AND Expression
+                                                                          Equality Expression
+                                                                            Relational Expression
+                                                                              Shift Expression
+                                                                                Shift Expression
+                                                                                  Additive Expression
+                                                                                    Multiplicative Expression
+                                                                                      Cast Expression
+                                                                                        Unary Expression
+                                                                                          Postfix Expression
+                                                                                            Primary Expression
+                                                                                              Identifier : x
+                                                                                Left Shift : <<
+                                                                                Additive Expression
+                                                                                  Multiplicative Expression
+                                                                                    Cast Expression
+                                                                                      Unary Expression
+                                                                                        Postfix Expression
+                                                                                          Primary Expression
+                                                                                            Identifier : y
+                                                      Semicolon : ;
+                                              Block Item
+                                                Statement
+                                                  Expression Statement
+                                                    Expression
+                                                      Expression
+                                                        Assignment Expression
+                                                          Unary Expression
+                                                            Postfix Expression
+                                                              Primary Expression
+                                                                Identifier : x
+                                                          Assignment Operator
+                                                            Assign : =
+                                                          Assignment Expression
+                                                            Conditional Expression
+                                                              Logical OR Expression
+                                                                Logical AND Expression
+                                                                  Inclusive OR Expression
+                                                                    Exclusive OR Expression
+                                                                      AND Expression
+                                                                        Equality Expression
+                                                                          Relational Expression
+                                                                            Shift Expression
+                                                                              Shift Expression
+                                                                                Additive Expression
+                                                                                  Multiplicative Expression
+                                                                                    Cast Expression
+                                                                                      Unary Expression
+                                                                                        Postfix Expression
+                                                                                          Primary Expression
+                                                                                            Identifier : x
+                                                                              Right Shift : >>
+                                                                              Additive Expression
+                                                                                Multiplicative Expression
+                                                                                  Cast Expression
+                                                                                    Unary Expression
+                                                                                      Postfix Expression
+                                                                                        Primary Expression
+                                                                                          Identifier : y
+                                                    Semicolon : ;
+                                            Block Item
+                                              Statement
+                                                Expression Statement
+                                                  Expression
+                                                    Expression
+                                                      Assignment Expression
+                                                        Unary Expression
+                                                          Postfix Expression
+                                                            Primary Expression
+                                                              Identifier : x
+                                                        Assignment Operator
+                                                          Assign : =
+                                                        Assignment Expression
+                                                          Conditional Expression
+                                                            Logical OR Expression
+                                                              Logical AND Expression
+                                                                Inclusive OR Expression
+                                                                  Exclusive OR Expression
+                                                                    AND Expression
+                                                                      Equality Expression
+                                                                        Relational Expression
+                                                                          Shift Expression
+                                                                            Additive Expression
+                                                                              Multiplicative Expression
+                                                                                Cast Expression
+                                                                                  Unary Expression
+                                                                                    Postfix Expression
+                                                                                      Primary Expression
+                                                                                        Parenthesis Open : (
+                                                                                        Expression
+                                                                                          Assignment Expression
+                                                                                            Conditional Expression
+                                                                                              Logical OR Expression
+                                                                                                Logical AND Expression
+                                                                                                  Inclusive OR Expression
+                                                                                                    Exclusive OR Expression
+                                                                                                      AND Expression
+                                                                                                        Equality Expression
+                                                                                                          Relational Expression
+                                                                                                            Relational Expression
+                                                                                                              Shift Expression
+                                                                                                                Additive Expression
+                                                                                                                  Multiplicative Expression
+                                                                                                                    Cast Expression
+                                                                                                                      Unary Expression
+                                                                                                                        Postfix Expression
+                                                                                                                          Primary Expression
+                                                                                                                            Identifier : x
+                                                                                                            Greater Than : >
+                                                                                                            Shift Expression
+                                                                                                              Additive Expression
+                                                                                                                Multiplicative Expression
+                                                                                                                  Cast Expression
+                                                                                                                    Unary Expression
+                                                                                                                      Postfix Expression
+                                                                                                                        Primary Expression
+                                                                                                                          Identifier : y
+                                                                                        Parenthesis Close : )
+                                                            Question Mark : ?
+                                                            Expression
+                                                              Assignment Expression
+                                                                Conditional Expression
+                                                                  Logical OR Expression
+                                                                    Logical AND Expression
+                                                                      Inclusive OR Expression
+                                                                        Exclusive OR Expression
+                                                                          AND Expression
+                                                                            Equality Expression
+                                                                              Relational Expression
+                                                                                Shift Expression
+                                                                                  Additive Expression
+                                                                                    Multiplicative Expression
+                                                                                      Cast Expression
+                                                                                        Unary Expression
+                                                                                          Postfix Expression
+                                                                                            Primary Expression
+                                                                                              Identifier : x
+                                                            Colon : :
+                                                            Conditional Expression
+                                                              Logical OR Expression
+                                                                Logical AND Expression
+                                                                  Inclusive OR Expression
+                                                                    Exclusive OR Expression
+                                                                      AND Expression
+                                                                        Equality Expression
+                                                                          Relational Expression
+                                                                            Shift Expression
+                                                                              Additive Expression
+                                                                                Multiplicative Expression
+                                                                                  Cast Expression
+                                                                                    Unary Expression
+                                                                                      Postfix Expression
+                                                                                        Primary Expression
+                                                                                          Identifier : y
+                                                  Semicolon : ;
+                                          Block Item
+                                            Statement
+                                              Expression Statement
+                                                Expression
+                                                  Expression
+                                                    Assignment Expression
+                                                      Unary Expression
+                                                        Postfix Expression
+                                                          Primary Expression
+                                                            Identifier : x
+                                                      Assignment Operator
+                                                        Multiply Assign : *=
+                                                      Assignment Expression
+                                                        Conditional Expression
+                                                          Logical OR Expression
+                                                            Logical AND Expression
+                                                              Inclusive OR Expression
+                                                                Exclusive OR Expression
+                                                                  AND Expression
+                                                                    Equality Expression
+                                                                      Relational Expression
+                                                                        Shift Expression
+                                                                          Additive Expression
+                                                                            Multiplicative Expression
+                                                                              Cast Expression
+                                                                                Unary Expression
+                                                                                  Postfix Expression
+                                                                                    Primary Expression
+                                                                                      Identifier : y
+                                                Semicolon : ;
+                                        Block Item
+                                          Statement
+                                            Expression Statement
+                                              Expression
+                                                Expression
+                                                  Assignment Expression
+                                                    Unary Expression
+                                                      Postfix Expression
+                                                        Primary Expression
+                                                          Identifier : x
+                                                    Assignment Operator
+                                                      Divide Assign : /=
+                                                    Assignment Expression
+                                                      Conditional Expression
+                                                        Logical OR Expression
+                                                          Logical AND Expression
+                                                            Inclusive OR Expression
+                                                              Exclusive OR Expression
+                                                                AND Expression
+                                                                  Equality Expression
+                                                                    Relational Expression
+                                                                      Shift Expression
+                                                                        Additive Expression
+                                                                          Multiplicative Expression
+                                                                            Cast Expression
+                                                                              Unary Expression
+                                                                                Postfix Expression
+                                                                                  Primary Expression
+                                                                                    Identifier : y
+                                              Semicolon : ;
+                                      Block Item
+                                        Statement
+                                          Expression Statement
+                                            Expression
+                                              Expression
+                                                Assignment Expression
+                                                  Unary Expression
+                                                    Postfix Expression
+                                                      Primary Expression
+                                                        Identifier : x
+                                                  Assignment Operator
+                                                    Modulo Assign : %=
+                                                  Assignment Expression
+                                                    Conditional Expression
+                                                      Logical OR Expression
+                                                        Logical AND Expression
+                                                          Inclusive OR Expression
+                                                            Exclusive OR Expression
+                                                              AND Expression
+                                                                Equality Expression
+                                                                  Relational Expression
+                                                                    Shift Expression
+                                                                      Additive Expression
+                                                                        Multiplicative Expression
+                                                                          Cast Expression
+                                                                            Unary Expression
+                                                                              Postfix Expression
+                                                                                Primary Expression
+                                                                                  Identifier : y
+                                            Semicolon : ;
+                                    Block Item
+                                      Statement
+                                        Expression Statement
+                                          Expression
+                                            Expression
+                                              Assignment Expression
+                                                Unary Expression
+                                                  Postfix Expression
+                                                    Primary Expression
+                                                      Identifier : x
+                                                Assignment Operator
+                                                  Add Assign : +=
+                                                Assignment Expression
+                                                  Conditional Expression
+                                                    Logical OR Expression
+                                                      Logical AND Expression
+                                                        Inclusive OR Expression
+                                                          Exclusive OR Expression
+                                                            AND Expression
+                                                              Equality Expression
+                                                                Relational Expression
+                                                                  Shift Expression
+                                                                    Additive Expression
+                                                                      Multiplicative Expression
+                                                                        Cast Expression
+                                                                          Unary Expression
+                                                                            Postfix Expression
+                                                                              Primary Expression
+                                                                                Identifier : y
+                                          Semicolon : ;
+                                  Block Item
+                                    Statement
+                                      Expression Statement
+                                        Expression
+                                          Expression
+                                            Assignment Expression
+                                              Unary Expression
+                                                Postfix Expression
+                                                  Primary Expression
+                                                    Identifier : x
+                                              Assignment Operator
+                                                Subtract Assign : -=
+                                              Assignment Expression
+                                                Conditional Expression
+                                                  Logical OR Expression
+                                                    Logical AND Expression
+                                                      Inclusive OR Expression
+                                                        Exclusive OR Expression
+                                                          AND Expression
+                                                            Equality Expression
+                                                              Relational Expression
+                                                                Shift Expression
+                                                                  Additive Expression
+                                                                    Multiplicative Expression
+                                                                      Cast Expression
+                                                                        Unary Expression
+                                                                          Postfix Expression
+                                                                            Primary Expression
+                                                                              Identifier : y
+                                        Semicolon : ;
+                                Block Item
+                                  Statement
+                                    Expression Statement
+                                      Expression
+                                        Expression
+                                          Assignment Expression
+                                            Unary Expression
+                                              Postfix Expression
+                                                Primary Expression
+                                                  Identifier : x
+                                            Assignment Operator
+                                              Left Shift Assign : <<=
+                                            Assignment Expression
+                                              Conditional Expression
+                                                Logical OR Expression
+                                                  Logical AND Expression
+                                                    Inclusive OR Expression
+                                                      Exclusive OR Expression
+                                                        AND Expression
+                                                          Equality Expression
+                                                            Relational Expression
+                                                              Shift Expression
+                                                                Additive Expression
+                                                                  Multiplicative Expression
+                                                                    Cast Expression
+                                                                      Unary Expression
+                                                                        Postfix Expression
+                                                                          Primary Expression
+                                                                            INTEGER_CONST : 2
+                                      Semicolon : ;
+                              Block Item
+                                Statement
+                                  Expression Statement
+                                    Expression
+                                      Expression
+                                        Assignment Expression
+                                          Unary Expression
+                                            Postfix Expression
+                                              Primary Expression
+                                                Identifier : x
+                                          Assignment Operator
+                                            Right Shift Assign : >>=
+                                          Assignment Expression
+                                            Conditional Expression
+                                              Logical OR Expression
+                                                Logical AND Expression
+                                                  Inclusive OR Expression
+                                                    Exclusive OR Expression
+                                                      AND Expression
+                                                        Equality Expression
+                                                          Relational Expression
+                                                            Shift Expression
+                                                              Additive Expression
+                                                                Multiplicative Expression
+                                                                  Cast Expression
+                                                                    Unary Expression
+                                                                      Postfix Expression
+                                                                        Primary Expression
+                                                                          INTEGER_CONST : 2
+                                    Semicolon : ;
+                            Block Item
+                              Statement
+                                Expression Statement
+                                  Expression
+                                    Expression
+                                      Assignment Expression
+                                        Unary Expression
+                                          Postfix Expression
+                                            Primary Expression
+                                              Identifier : x
+                                        Assignment Operator
+                                          AND Assign : &=
+                                        Assignment Expression
+                                          Conditional Expression
+                                            Logical OR Expression
+                                              Logical AND Expression
+                                                Inclusive OR Expression
+                                                  Exclusive OR Expression
+                                                    AND Expression
+                                                      Equality Expression
+                                                        Relational Expression
+                                                          Shift Expression
+                                                            Additive Expression
+                                                              Multiplicative Expression
+                                                                Cast Expression
+                                                                  Unary Expression
+                                                                    Postfix Expression
+                                                                      Primary Expression
+                                                                        Identifier : y
+                                  Semicolon : ;
+                          Block Item
+                            Statement
+                              Expression Statement
+                                Expression
+                                  Expression
+                                    Assignment Expression
+                                      Unary Expression
+                                        Postfix Expression
+                                          Primary Expression
+                                            Identifier : x
+                                      Assignment Operator
+                                        XOR Assign : ^=
+                                      Assignment Expression
+                                        Conditional Expression
+                                          Logical OR Expression
+                                            Logical AND Expression
+                                              Inclusive OR Expression
+                                                Exclusive OR Expression
+                                                  AND Expression
+                                                    Equality Expression
+                                                      Relational Expression
+                                                        Shift Expression
+                                                          Additive Expression
+                                                            Multiplicative Expression
+                                                              Cast Expression
+                                                                Unary Expression
+                                                                  Postfix Expression
+                                                                    Primary Expression
+                                                                      Identifier : y
+                                Semicolon : ;
+                        Block Item
+                          Statement
+                            Expression Statement
+                              Expression
+                                Expression
+                                  Assignment Expression
+                                    Unary Expression
+                                      Postfix Expression
+                                        Primary Expression
+                                          Identifier : x
+                                    Assignment Operator
+                                      OR Assign : |=
+                                    Assignment Expression
+                                      Conditional Expression
+                                        Logical OR Expression
+                                          Logical AND Expression
+                                            Inclusive OR Expression
+                                              Exclusive OR Expression
+                                                AND Expression
+                                                  Equality Expression
+                                                    Relational Expression
+                                                      Shift Expression
+                                                        Additive Expression
+                                                          Multiplicative Expression
+                                                            Cast Expression
+                                                              Unary Expression
+                                                                Postfix Expression
+                                                                  Primary Expression
+                                                                    Identifier : y
+                              Semicolon : ;
+                      Block Item
+                        Statement
+                          Selection Statement
+                            Switch : switch
+                            Parenthesis Open : (
+                            Expression
+                              Assignment Expression
+                                Conditional Expression
+                                  Logical OR Expression
+                                    Logical AND Expression
+                                      Inclusive OR Expression
+                                        Exclusive OR Expression
+                                          AND Expression
+                                            Equality Expression
+                                              Relational Expression
+                                                Shift Expression
+                                                  Additive Expression
+                                                    Multiplicative Expression
+                                                      Cast Expression
+                                                        Unary Expression
+                                                          Postfix Expression
+                                                            Primary Expression
+                                                              Identifier : favoriteColor
+                            Parenthesis Close : )
+                            Statement
+                              Compound Statement
+                                Curly Brace Open : {
+                                Block Item List
+                                  Block Item List
+                                    Block Item List
+                                      Block Item List
+                                        Block Item
+                                          Statement
+                                            Labeled Statement
+                                              Case : case
+                                              Constant Expression
+                                                Conditional Expression
+                                                  Logical OR Expression
+                                                    Logical AND Expression
+                                                      Inclusive OR Expression
+                                                        Exclusive OR Expression
+                                                          AND Expression
+                                                            Equality Expression
+                                                              Relational Expression
+                                                                Shift Expression
+                                                                  Additive Expression
+                                                                    Multiplicative Expression
+                                                                      Cast Expression
+                                                                        Unary Expression
+                                                                          Postfix Expression
+                                                                            Primary Expression
+                                                                              Identifier : Red
+                                              Colon : :
+                                              Statement
+                                                Jump Statement
+                                                  Break : break
+                                                  Semicolon : ;
+                                      Block Item
+                                        Statement
+                                          Labeled Statement
+                                            Case : case
+                                            Constant Expression
+                                              Conditional Expression
+                                                Logical OR Expression
+                                                  Logical AND Expression
+                                                    Inclusive OR Expression
+                                                      Exclusive OR Expression
+                                                        AND Expression
+                                                          Equality Expression
+                                                            Relational Expression
+                                                              Shift Expression
+                                                                Additive Expression
+                                                                  Multiplicative Expression
+                                                                    Cast Expression
+                                                                      Unary Expression
+                                                                        Postfix Expression
+                                                                          Primary Expression
+                                                                            Identifier : Blue
+                                            Colon : :
+                                            Statement
+                                              Jump Statement
+                                                Break : break
+                                                Semicolon : ;
+                                    Block Item
+                                      Statement
+                                        Labeled Statement
+                                          Default : default
+                                          Colon : :
+                                          Statement
+                                            Jump Statement
+                                              Break : break
+                                              Semicolon : ;
+                                Curly Brace Close : }
+                    Block Item
+                      Declaration
+                        Declaration Specifiers
+                          Type Specifier
+                            Int : int
+                          Declaration Specifiers : epsilon
+                        Init Declarator List
+                          Init Declarator List
+                            Init Declarator
+                              Declarator
+                                Pointer : epsilon
+                                Direct Declarator
+                                  Identifier : count
+                              Assign : =
+                              Initializer
+                                Assignment Expression
+                                  Conditional Expression
+                                    Logical OR Expression
+                                      Logical AND Expression
+                                        Inclusive OR Expression
+                                          Exclusive OR Expression
+                                            AND Expression
+                                              Equality Expression
+                                                Relational Expression
+                                                  Shift Expression
+                                                    Additive Expression
+                                                      Multiplicative Expression
+                                                        Cast Expression
+                                                          Unary Expression
+                                                            Postfix Expression
+                                                              Primary Expression
+                                                                INTEGER_CONST : 5
+                        Semicolon : ;
+                  Block Item
+                    Statement
+                      Iteration Statement
+                        While : while
+                        Parenthesis Open : (
+                        Expression
+                          Assignment Expression
+                            Conditional Expression
+                              Logical OR Expression
+                                Logical AND Expression
+                                  Inclusive OR Expression
+                                    Exclusive OR Expression
+                                      AND Expression
+                                        Equality Expression
+                                          Relational Expression
+                                            Relational Expression
+                                              Shift Expression
+                                                Additive Expression
+                                                  Multiplicative Expression
+                                                    Cast Expression
+                                                      Unary Expression
+                                                        Postfix Expression
+                                                          Primary Expression
+                                                            Identifier : count
+                                            Greater Than : >
+                                            Shift Expression
+                                              Additive Expression
+                                                Multiplicative Expression
+                                                  Cast Expression
+                                                    Unary Expression
+                                                      Postfix Expression
+                                                        Primary Expression
+                                                          INTEGER_CONST : 0
+                        Parenthesis Close : )
+                        Statement
+                          Compound Statement
+                            Curly Brace Open : {
+                            Block Item List
+                              Block Item List
+                                Block Item
+                                  Statement
+                                    Expression Statement
+                                      Expression
+                                        Expression
+                                          Assignment Expression
+                                            Conditional Expression
+                                              Logical OR Expression
+                                                Logical AND Expression
+                                                  Inclusive OR Expression
+                                                    Exclusive OR Expression
+                                                      AND Expression
+                                                        Equality Expression
+                                                          Relational Expression
+                                                            Shift Expression
+                                                              Additive Expression
+                                                                Multiplicative Expression
+                                                                  Cast Expression
+                                                                    Unary Expression
+                                                                      Postfix Expression
+                                                                        Postfix Expression
+                                                                          Primary Expression
+                                                                            Identifier : count
+                                                                        Decrement : --
+                                      Semicolon : ;
+                            Curly Brace Close : }
+                Block Item
+                  Statement
+                    Iteration Statement
+                      For : for
+                      Parenthesis Open : (
+                      Declaration
+                        Declaration Specifiers
+                          Type Specifier
+                            Int : int
+                          Declaration Specifiers : epsilon
+                        Init Declarator List
+                          Init Declarator List
+                            Init Declarator
+                              Declarator
+                                Pointer : epsilon
+                                Direct Declarator
+                                  Identifier : i
+                              Assign : =
+                              Initializer
+                                Assignment Expression
+                                  Conditional Expression
+                                    Logical OR Expression
+                                      Logical AND Expression
+                                        Inclusive OR Expression
+                                          Exclusive OR Expression
+                                            AND Expression
+                                              Equality Expression
+                                                Relational Expression
+                                                  Shift Expression
+                                                    Additive Expression
+                                                      Multiplicative Expression
+                                                        Cast Expression
+                                                          Unary Expression
+                                                            Postfix Expression
+                                                              Primary Expression
+                                                                INTEGER_CONST : 0
+                        Semicolon : ;
+                      Semicolon : ;
+                      Expression
+                        Expression
+                          Assignment Expression
+                            Conditional Expression
+                              Logical OR Expression
+                                Logical AND Expression
+                                  Inclusive OR Expression
+                                    Exclusive OR Expression
+                                      AND Expression
+                                        Equality Expression
+                                          Relational Expression
+                                            Relational Expression
+                                              Shift Expression
+                                                Additive Expression
+                                                  Multiplicative Expression
+                                                    Cast Expression
+                                                      Unary Expression
+                                                        Postfix Expression
+                                                          Primary Expression
+                                                            Identifier : i
+                                            Less Than : <
+                                            Shift Expression
+                                              Additive Expression
+                                                Multiplicative Expression
+                                                  Cast Expression
+                                                    Unary Expression
+                                                      Postfix Expression
+                                                        Primary Expression
+                                                          INTEGER_CONST : 10
+                      Semicolon : ;
+                      Expression
+                        Expression
+                          Assignment Expression
+                            Conditional Expression
+                              Logical OR Expression
+                                Logical AND Expression
+                                  Inclusive OR Expression
+                                    Exclusive OR Expression
+                                      AND Expression
+                                        Equality Expression
+                                          Relational Expression
+                                            Shift Expression
+                                              Additive Expression
+                                                Multiplicative Expression
+                                                  Cast Expression
+                                                    Unary Expression
+                                                      Postfix Expression
+                                                        Postfix Expression
+                                                          Primary Expression
+                                                            Identifier : i
+                                                        Increment : ++
+                      Parenthesis Close : )
+                      Statement
+                        Compound Statement
+                          Curly Brace Open : {
+                          Block Item List
+                            Block Item List
+                              Block Item
+                                Statement
+                                  Selection Statement
+                                    If : if
+                                    Parenthesis Open : (
+                                    Expression
+                                      Assignment Expression
+                                        Conditional Expression
+                                          Logical OR Expression
+                                            Logical AND Expression
+                                              Inclusive OR Expression
+                                                Exclusive OR Expression
+                                                  AND Expression
+                                                    Equality Expression
+                                                      Equality Expression
+                                                        Relational Expression
+                                                          Shift Expression
+                                                            Additive Expression
+                                                              Multiplicative Expression
+                                                                Cast Expression
+                                                                  Unary Expression
+                                                                    Postfix Expression
+                                                                      Primary Expression
+                                                                        Identifier : i
+                                                      Equal : ==
+                                                      Relational Expression
+                                                        Shift Expression
+                                                          Additive Expression
+                                                            Multiplicative Expression
+                                                              Cast Expression
+                                                                Unary Expression
+                                                                  Postfix Expression
+                                                                    Primary Expression
+                                                                      INTEGER_CONST : 5
+                                    Parenthesis Close : )
+                                    Statement
+                                      Jump Statement
+                                        Continue : continue
+                                        Semicolon : ;
+                                    Else : else
+                                    Statement
+                                      Selection Statement
+                                        If : if
+                                        Parenthesis Open : (
+                                        Expression
+                                          Assignment Expression
+                                            Conditional Expression
+                                              Logical OR Expression
+                                                Logical AND Expression
+                                                  Inclusive OR Expression
+                                                    Exclusive OR Expression
+                                                      AND Expression
+                                                        Equality Expression
+                                                          Equality Expression
+                                                            Relational Expression
+                                                              Shift Expression
+                                                                Additive Expression
+                                                                  Multiplicative Expression
+                                                                    Cast Expression
+                                                                      Unary Expression
+                                                                        Postfix Expression
+                                                                          Primary Expression
+                                                                            Identifier : i
+                                                          Equal : ==
+                                                          Relational Expression
+                                                            Shift Expression
+                                                              Additive Expression
+                                                                Multiplicative Expression
+                                                                  Cast Expression
+                                                                    Unary Expression
+                                                                      Postfix Expression
+                                                                        Primary Expression
+                                                                          INTEGER_CONST : 9
+                                        Parenthesis Close : )
+                                        Statement
+                                          Jump Statement
+                                            Break : break
+                                            Semicolon : ;
+                          Curly Brace Close : }
+              Block Item
+                Statement
+                  Selection Statement
+                    If : if
+                    Parenthesis Open : (
+                    Expression
+                      Assignment Expression
+                        Conditional Expression
+                          Logical OR Expression
+                            Logical AND Expression
+                              Inclusive OR Expression
+                                Exclusive OR Expression
+                                  AND Expression
+                                    Equality Expression
+                                      Relational Expression
+                                        Shift Expression
+                                          Additive Expression
+                                            Multiplicative Expression
+                                              Cast Expression
+                                                Unary Expression
+                                                  Postfix Expression
+                                                    Primary Expression
+                                                      Identifier : flag
+                    Parenthesis Close : )
+                    Statement
+                      Compound Statement
+                        Curly Brace Open : {
+                        Block Item List
+                          Block Item List
+                            Block Item
+                              Statement
+                                Expression Statement
+                                  Expression
+                                    Expression
+                                      Assignment Expression
+                                        Unary Expression
+                                          Postfix Expression
+                                            Primary Expression
+                                              Identifier : x
+                                        Assignment Operator
+                                          Assign : =
+                                        Assignment Expression
+                                          Conditional Expression
+                                            Logical OR Expression
+                                              Logical AND Expression
+                                                Inclusive OR Expression
+                                                  Exclusive OR Expression
+                                                    AND Expression
+                                                      Equality Expression
+                                                        Relational Expression
+                                                          Shift Expression
+                                                            Additive Expression
+                                                              Multiplicative Expression
+                                                                Cast Expression
+                                                                  Unary Expression
+                                                                    Postfix Expression
+                                                                      Primary Expression
+                                                                        INTEGER_CONST : 50
+                                  Semicolon : ;
+                        Curly Brace Close : }
+                    Else : else
+                    Statement
+                      Compound Statement
+                        Curly Brace Open : {
+                        Block Item List
+                          Block Item List
+                            Block Item
+                              Statement
+                                Expression Statement
+                                  Expression
+                                    Expression
+                                      Assignment Expression
+                                        Unary Expression
+                                          Postfix Expression
+                                            Primary Expression
+                                              Identifier : x
+                                        Assignment Operator
+                                          Assign : =
+                                        Assignment Expression
+                                          Conditional Expression
+                                            Logical OR Expression
+                                              Logical AND Expression
+                                                Inclusive OR Expression
+                                                  Exclusive OR Expression
+                                                    AND Expression
+                                                      Equality Expression
+                                                        Relational Expression
+                                                          Shift Expression
+                                                            Additive Expression
+                                                              Multiplicative Expression
+                                                                Cast Expression
+                                                                  Unary Expression
+                                                                    Postfix Expression
+                                                                      Primary Expression
+                                                                        INTEGER_CONST : 100
+                                  Semicolon : ;
+                        Curly Brace Close : }
+            Block Item
+              Statement
+                Jump Statement
+                  Return : return
+                  Expression
+                    Expression
+                      Assignment Expression
+                        Conditional Expression
+                          Logical OR Expression
+                            Logical AND Expression
+                              Inclusive OR Expression
+                                Exclusive OR Expression
+                                  AND Expression
+                                    Equality Expression
+                                      Relational Expression
+                                        Shift Expression
+                                          Additive Expression
+                                            Multiplicative Expression
+                                              Cast Expression
+                                                Unary Expression
+                                                  Postfix Expression
+                                                    Primary Expression
+                                                      INTEGER_CONST : 0
+                  Semicolon : ;
+        Curly Brace Close : }
